@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 16px;
+  color: #333;
+}
+nav a {
+  margin-right: 16px;
+  color: #d97706;
+  font-weight: bold;
+  text-decoration: none;
+}
+h1 { color: #d97706; }
+table { border-collapse: collapse; }
+td, th { border: 1px solid #ccc; padding: 6px 12px; }
